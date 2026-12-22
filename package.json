@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@actions/core": "^1.11.1",
-    "@mdn/mdn-http-observatory": "^1.4.0"
+    "@mdn/mdn-http-observatory": "^1.7.2"
   },
   "devDependencies": {
     "@etchteam/eslint-config": "^2.2.2",
